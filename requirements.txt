@@ -1,2 +1,5 @@
-claude-code-sdk>=0.0.25
-python-dotenv>=1.0.0
+# Core dependencies for autonomous coding agent
+# Using compatible release (~=) to allow patch updates while preventing breaking changes
+
+claude-code-sdk~=0.0.25  # Claude Agent SDK - pin minor version (pre-1.0, breaking changes common)
+python-dotenv~=1.0       # Environment variable loading from .env files
